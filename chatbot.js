@@ -18,16 +18,16 @@ const client = new Client({
 
 // QR Code
 client.on("qr", (qr) => {
-  console.log("📲 Escaneie o QR Code abaixo:");
+  console.log("Escaneie o QR Code:");
   qrcode.generate(qr, { small: true });
 });
 
 client.on("ready", () => {
-  console.log("✅ Tudo certo! WhatsApp conectado.");
+  console.log("WhatsApp conectado.");
 });
 
 client.on("disconnected", (reason) => {
-  console.log("⚠️ Desconectado:", reason);
+  console.log("Desconectado:", reason);
 });
 
 client.initialize();
